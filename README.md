@@ -7,7 +7,7 @@ This app illustrates the step-by-step development of a comprehensive advanced ta
 
 ## Deploy
 
-[Demo](https://react-table-gray.vercel.app) hosted with Vercel. 
+[Demo](https://react-table-vite.vercel.app) hosted with Vercel. 
 
 ## Tech Stack
 
