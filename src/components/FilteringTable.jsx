@@ -1,4 +1,4 @@
-import React, { useMemo } from "react";
+import { useMemo } from "react";
 import { useTable, useGlobalFilter } from "react-table";
 import MOCK_DATA from "../config/MOCK_DATA.json";
 import { COLUMNS } from "../utils/columns";
